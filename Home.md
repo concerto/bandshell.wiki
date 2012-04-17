@@ -1,1 +1,1 @@
-Welcome to the bandshell wiki!
+The [BandShell Spec]

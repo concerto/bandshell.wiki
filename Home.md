@@ -1,1 +1,1 @@
-The [[BandShell Spec]]
+[[BandShell Spec]]

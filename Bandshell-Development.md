@@ -22,3 +22,6 @@ bin/bandshelld start
 After invoking the start command, you should see two PID files and two output files created. If the webserver failed to start, look into bandshelld.output for error details. Note that successive runs append to this file so you may want to clear it out occasionally.
 
 You can control bin/bandshelld with the start, stop, zap, and status commands. You can also start it up with the run command to get more feedback on the console, which may be useful for debugging. However this will prevent the background daemon from starting, so settings will not be updated from the server.
+
+### Troubleshooting
+If you get binding errors you may need to check and see if IPv6 is enabled. (See issue #24 for more information.)

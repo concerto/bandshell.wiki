@@ -26,7 +26,7 @@ git clone https://github.com/concerto/bandshell.git
 cd bandshell
 bundle install --path vendor/bundle
 export RACK_ENV=development
-bin/bandshelld start
+bundle exec bin/bandshelld start
 ```
 
 After invoking the start command, you should see two PID files and two output files created. If the webserver failed to start, look into bandshelld.output for error details. Note that successive runs append to this file so you may want to clear it out occasionally.

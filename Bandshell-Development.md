@@ -10,6 +10,19 @@ To cut your own bandshell gem off the latest MASTER code or your own branch, fol
 1. If this is your personal computer, run "export RACK_ENV=development" to prevent Bandshell from making changes to your networking settings.
 1. Run "bandshelld run" to launch the Sinatra daemon and go to http://127.0.0.1:4567
 
+# Cutting the gem for rubygems (project owners only)
+
+To release a new version of the gem, follow these steps:
+
+1. Open a terminal in the root directory of your local bandshell working copy
+1. Edit bandshell.gemspec and increase the version number, and commit and push this change.
+1. Tag the commit and push the new tag to github `git tag -a "1.6" -m "Bandshell version 1.6 tag"; git push origin 1.6`
+1. Build the Bandshell gem with "gem build bandshell.gemspec"
+1. Push the gem to rubygems with `gem push bandshell-1.6.gem`
+1. Check rubygems.org and github.com to make sure the gem and tag have been pushed.
+
+https://rubygems.org/gems/bandshell
+
 # Getting a live development environment running
 
 Most end users will run bandshell via its gem, which provides the bandshelld executable to launch the application and daemon. However when working on the app, we want to be able to run it from outside of that environment. Here is a method which will:
